@@ -1,0 +1,47 @@
+
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.inputs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+#conclusao {
+    padding-top: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0;
+
+}
+
+#button {
+    width: 80px;
+    height: 25px;
+    text-align: center;
+    font-size: 15px;
+    background-color: rgb(2, 2, 190);
+    color: white;
+    border: 2.5px white;
+    border-radius: 15px;
+    flex-wrap: nowrap;
+}
+
+span.ver {
+    color: rgb(23, 167, 23);
+}
+
+span.am {
+    color: rgb(238, 238, 11);
+}
+
+span.az {
+    color: rgb(2, 2, 190);
+}
